@@ -15,6 +15,6 @@ hfpdf.pdf(pars, data)
 |
 v
 
-[ ]
+[ ] single float pdf value
 
 ```
